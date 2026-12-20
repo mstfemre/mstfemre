@@ -35,9 +35,4 @@ Tools I reach for: Python, Linux, Kali Linux, Next.js, Java.
 
 <br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mstfemre/mstfemre/main/profile-3d-contrib/profile-crimson.svg" />
-  <img src="https://raw.githubusercontent.com/mstfemre/mstfemre/main/profile-3d-contrib/profile-crimson.svg" width="100%" alt="3D contribution calendar" />
-</picture>
-
 <p align="center"><sub>Open to internships in offensive security, application security and security tooling.</sub></p>
