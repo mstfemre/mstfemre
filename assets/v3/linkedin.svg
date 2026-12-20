@@ -1,18 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="168" height="46" viewBox="0 0 168 46" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="40" viewBox="0 0 136 40" role="img" aria-labelledby="title">
   <title id="title">LinkedIn</title>
-  <style>
-    .signal { animation: glow 4s ease-in-out infinite }
-    @keyframes glow { 0%,100% { opacity:.55 } 50% { opacity:1 } }
-    @media (prefers-reduced-motion: reduce) { .signal { animation:none } }
-  </style>
-  <defs>
-    <linearGradient id="shade"><stop stop-color="#38111f"/><stop offset=".45" stop-color="#19121c"/><stop offset="1" stop-color="#11131b"/></linearGradient>
-  </defs>
-  <rect x=".75" y=".75" width="166.5" height="44.5" rx="10" fill="url(#shade)" stroke="#842337" stroke-width="1.5"/>
-  <path d="M14 1h27l-3 3H17Z" fill="#ff304c"/>
-  <rect x="16" y="12" width="22" height="22" rx="3" fill="#ff4964"/>
-  <path fill="#190f18" d="M20 20h3v10h-3zm5 0h3v1.4q1-1.8 3-1.8 4 0 4 4.7V30h-3v-5.4q0-2.3-1.8-2.3-2.2 0-2.2 2.4V30h-3Z"/>
-  <circle cx="21.5" cy="16.9" r="1.8" fill="#190f18"/>
-  <text x="51" y="29" fill="#fff4f7" font-size="17" font-weight="600" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,Liberation Sans,sans-serif">LinkedIn</text>
-  <path d="M138 30l13-13m-11 0h11v11" fill="none" stroke="#ff6f84" stroke-width="2" class="signal"/>
+  <rect width="136" height="40" rx="6" fill="#7a0e1c"/>
+  <text x="18" y="26" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="17" font-weight="600" fill="#e6edf3">LinkedIn</text>
+  <path d="M105 26l12-12m-10 0h10v10" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linejoin="round"/>
 </svg>
