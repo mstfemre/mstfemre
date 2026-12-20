@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="524" viewBox="0 0 840 524" role="img" aria-labelledby="title desc">
+  <title id="title">CrimsonWeb — authorized scan · 127.0.0.1 (local lab)</title>
+  <desc id="desc">CrimsonWeb v2.1.0 detected CrimsonDemo/1.0 on HTTP port 49899. The local run reported 7 web findings and 0 CVE matches.</desc>
+  <style>
+    text{font-family:'Geist Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono',monospace;font-variant-ligatures:none}
+    .chrome{fill:#8b8b95;font-size:12px}
+    .heading{fill:#a1a1aa}
+    @media (prefers-reduced-motion: reduce) {
+      .step,.cursor{opacity:1 !important}
+      .bar{clip-path:none}
+    }
+  </style>
+  <defs>
+    <clipPath id="ports">
+      <rect y="-16" width="235.2" height="21">
+        <animate attributeName="width" calcMode="discrete" dur="12s" repeatCount="indefinite"
+          values="0;8.4;16.8;25.2;33.6;42;50.4;58.8;67.2;75.6;84;92.4;100.8;109.2;117.6;126;134.4;142.8;151.2;159.6;168;176.4;184.8;193.2;201.6;210;218.4;226.8;235.2"
+          keyTimes="0;0.051;0.058;0.065;0.072;0.079;0.086;0.093;0.100;0.107;0.114;0.121;0.128;0.135;0.142;0.149;0.156;0.163;0.170;0.177;0.184;0.191;0.198;0.205;0.212;0.219;0.226;0.233;0.240"/>
+      </rect>
+    </clipPath>
+    <clipPath id="services">
+      <rect y="-16" width="235.2" height="21">
+        <animate attributeName="width" calcMode="discrete" dur="12s" repeatCount="indefinite"
+          values="0;8.4;16.8;25.2;33.6;42;50.4;58.8;67.2;75.6;84;92.4;100.8;109.2;117.6;126;134.4;142.8;151.2;159.6;168;176.4;184.8;193.2;201.6;210;218.4;226.8;235.2"
+          keyTimes="0;0.321;0.328;0.335;0.342;0.349;0.356;0.363;0.370;0.377;0.384;0.391;0.398;0.405;0.412;0.419;0.426;0.433;0.440;0.447;0.454;0.461;0.468;0.475;0.482;0.489;0.496;0.503;0.510"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect x=".5" y=".5" width="839" height="523" rx="14" fill="#0a0a0d" stroke="#1c1c22"/>
+  <path d="M1 44.5H839M1 479.5H839" stroke="#1c1c22"/>
+  <g class="chrome">
+    <g opacity=".7">
+      <circle cx="26" cy="22" r="4"/>
+      <circle cx="41" cy="22" r="4"/>
+      <circle cx="56" cy="22" r="4"/>
+    </g>
+    <text x="420" y="26" text-anchor="middle">crimsonweb — authorized scan · 127.0.0.1 (local lab)</text>
+    <text x="26" y="506">CrimsonWeb v2.1.0 · Python · no Nmap / masscan</text>
+    <text x="814" y="506" text-anchor="end">real local run · loopback only</text>
+  </g>
+
+  <g transform="translate(26 0)" font-size="14" fill="#f5f5f7">
+    <g>
+      <text y="70" fill="#db1229" font-size="16" font-weight="600">CrimsonWeb v2.1.0 | Authorized Web &amp; Service Scanner</text>
+      <text y="93" fill="#8b8b95">multi-egress | ban-aware | adaptive pacing | audit logged</text>
+      <path d="M0 112.5H788" stroke="#1c1c22"/>
+      <text y="138" class="heading">[ Session ]</text>
+      <text y="159">Target: 127.0.0.1 (127.0.0.1) | Ports: 1 | Mode: connect</text>
+    </g>
+
+    <g transform="translate(0 194)">
+      <text class="heading">[ Port Scan ]</text>
+      <g transform="translate(0 21)">
+        <text textLength="134.4" lengthAdjust="spacingAndGlyphs">Scanning ports [</text>
+        <g transform="translate(134.4 0)" class="bar" clip-path="url(#ports)">
+          <text textLength="235.2" lengthAdjust="spacingAndGlyphs">############################</text>
+        </g>
+        <text x="369.6">]</text>
+        <text class="step" x="386.4"><animate attributeName="opacity" values="0;1" calcMode="discrete" keyTimes="0;0.24" dur="12s" repeatCount="indefinite"/>100% (1/1)</text>
+      </g>
+    </g>
+
+    <g transform="translate(0 257)" class="step">
+      <animate attributeName="opacity" values="0;1" calcMode="discrete" keyTimes="0;0.3" dur="12s" repeatCount="indefinite"/>
+      <text class="heading">[ Service Detection ]</text>
+      <g transform="translate(0 21)">
+        <text textLength="134.4" lengthAdjust="spacingAndGlyphs">Fingerprinting [</text>
+        <g transform="translate(134.4 0)" class="bar" clip-path="url(#services)">
+          <text textLength="235.2" lengthAdjust="spacingAndGlyphs">############################</text>
+        </g>
+        <text x="369.6">]</text>
+        <text class="step" x="386.4"><animate attributeName="opacity" values="0;1" calcMode="discrete" keyTimes="0;0.51" dur="12s" repeatCount="indefinite"/>100% (1/1)</text>
+      </g>
+    </g>
+
+    <g class="step">
+      <animate attributeName="opacity" values="0;1" calcMode="discrete" keyTimes="0;0.56" dur="12s" repeatCount="indefinite"/>
+      <text y="320" class="heading">[ Results ]</text>
+      <text y="341" class="heading">PORT<tspan x="88">SERVICE</tspan><tspan x="216">VERSION</tspan><tspan x="430">FINDINGS</tspan></text>
+      <path d="M0 350.5H788" stroke="#1c1c22"/>
+      <g class="step">
+        <animate attributeName="opacity" values="0;1" calcMode="discrete" keyTimes="0;0.63" dur="12s" repeatCount="indefinite"/>
+        <text y="367">49899<tspan x="88">http</tspan><tspan x="216">CrimsonDemo/1.0</tspan><tspan x="430">files=1, api=2, headers=4, mitre=3,...</tspan></text>
+      </g>
+    </g>
+
+    <g class="step">
+      <animate attributeName="opacity" values="0;1" calcMode="discrete" keyTimes="0;0.73" dur="12s" repeatCount="indefinite"/>
+      <text y="409"><tspan class="heading">Summary:</tspan> 1 open port(s) | 1 web service(s) | 1 sensitive path hit(s)</text>
+      <text y="430">| 2 API indicator(s) | 7 web finding(s) | 0 CVE match(es)</text>
+      <rect class="cursor" y="440" width="8" height="14">
+        <animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite"
+          values="0;1;0;1;0;1;0;1" keyTimes="0;.74;.78;.82;.86;.90;.94;.98"/>
+      </rect>
+    </g>
+  </g>
+</svg>

@@ -1,41 +1,43 @@
-<img src="assets/v3/hero.svg" width="100%" alt="Mustafa Emre Çelebi — Offensive security &amp; web technologies. Security through building. Kayseri, Türkiye." />
+<a href="https://mustafaemrecelebi.com"><picture>
+  <source srcset="assets/v6/hero.webp" type="image/webp" />
+  <img src="assets/v6/hero.png" width="100%" alt="Mustafa Emre Çelebi — Open to internships and freelance. I build the tools I use, and websites for businesses." />
+</picture></a>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/mustafa-emre-%C3%A7elebi/"><img src="assets/v3/linkedin.svg" height="36" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="mailto:mstfclb23@gmail.com"><img src="assets/v3/email.svg" height="36" alt="Email" /></a>
-  &nbsp;
-  <img src="assets/v3/internships.svg" height="36" alt="Open to internships" />
+<p align="center">
+  <a href="https://mustafaemrecelebi.com"><b>mustafaemrecelebi.com</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mustafa-emre-%C3%A7elebi/">LinkedIn</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:mstfclb23@gmail.com">Email</a>
 </p>
 
-I'm a **Software Engineering student at Erciyes University** and **Head of Projects at EruSiber**. I build security tools in Python and websites with Next.js. My current focus is offensive security and web application security.
+<br />
 
-### <img src="assets/v3/section.svg" width="6" alt="" /> Featured project
+I study **Software Engineering at Erciyes University** and lead projects at **EruSiber**. I write security tooling in Python and build websites with Next.js. Most of my time goes into offensive security and web application security.
 
-<a href="https://github.com/mstfemre/CrimsonWeb"><img src="assets/v3/crimsonweb.svg" width="100%" alt="CrimsonWeb — A Python network and web security scanner. Discover open ports and services, inspect web security and TLS, and export JSON and Markdown reports." /></a>
+<br />
 
-I built **CrimsonWeb** to take a scan from port discovery to a readable report. Its Python engine identifies services and checks websites for security issues without relying on Nmap or masscan.
+## CrimsonWeb
 
-[Source code](https://github.com/mstfemre/CrimsonWeb) &nbsp; / &nbsp; [User guide](https://github.com/mstfemre/CrimsonWeb/blob/main/docs/USER_GUIDE.md) &nbsp; / &nbsp; [Local lab demo](demo/README.md)
+<a href="https://github.com/mstfemre/CrimsonWeb"><img src="assets/v6/crimsonweb-terminal.svg" width="100%" alt="CrimsonWeb running against a local lab: ASCII banner, port scan, service detection, results table and summary." /></a>
 
-### <img src="assets/v3/section.svg" width="6" alt="" /> What I work on
+A network and web security scanner with its own Python engine, no Nmap or masscan underneath. It finds open ports, fingerprints services, checks web security and TLS, and writes the findings to JSON and Markdown.
 
-<img src="assets/v3/focus.svg" width="100%" alt="Network reconnaissance — port discovery, service fingerprinting and TLS analysis. Web security — HTTP security checks, exposure analysis and finding validation. Python tooling — native probes, controlled scanning and readable reports." />
+[Source](https://github.com/mstfemre/CrimsonWeb) &nbsp;·&nbsp; [User guide](https://github.com/mstfemre/CrimsonWeb/blob/main/docs/USER_GUIDE.md) &nbsp;·&nbsp; [Local lab demo](demo/README.md)
 
-### <img src="assets/v3/section.svg" width="6" alt="" /> Toolkit
+<br />
 
-<img src="assets/v3/toolkit.svg" width="100%" alt="Python, Linux, Kali Linux, Next.js and Java" />
+## Also
 
-### <img src="assets/v3/section.svg" width="6" alt="" /> Also building for the web
+Websites for businesses, built with Next.js: [AskMe Creative](https://askmecreative.com) &nbsp;·&nbsp; [CRK Tourism](https://crktourism.com)
 
-I built the websites for [AskMe Creative ↗](https://askmecreative.com) and [CRK Tourism ↗](https://crktourism.com) with Next.js.
+Tools I reach for: Python, Linux, Kali Linux, Next.js, Java.
 
-### <img src="assets/v3/section.svg" width="6" alt="" /> Contributions
+<br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mstfemre/mstfemre/main/assets/contributions/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mstfemre/mstfemre/main/assets/contributions/snake-light.svg" />
-  <img src="https://raw.githubusercontent.com/mstfemre/mstfemre/main/assets/contributions/snake-dark.svg" width="100%" alt="Animated contribution calendar with a crimson snake" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mstfemre/mstfemre/main/profile-3d-contrib/profile-crimson.svg" />
+  <img src="https://raw.githubusercontent.com/mstfemre/mstfemre/main/profile-3d-contrib/profile-crimson.svg" width="100%" alt="3D contribution calendar" />
 </picture>
 
 <p align="center"><sub>Open to internships in offensive security, application security and security tooling.</sub></p>
