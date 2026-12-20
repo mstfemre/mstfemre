@@ -1,42 +1,36 @@
-<img src="assets/header-v2-red.svg" width="100%" alt="Mustafa Emre Çelebi — Offensive security & web technologies" />
+<img src="assets/v3/hero.svg" width="100%" alt="Mustafa Emre Çelebi — Offensive security &amp; web technologies. Security through building. Kayseri, Türkiye." />
 
-<p>
-  <a href="https://www.linkedin.com/in/mustafa-emre-%C3%A7elebi/"><img src="assets/link-linkedin-red.svg" height="32" alt="LinkedIn" /></a>
-  <a href="mailto:mstfclb23@gmail.com"><img src="assets/link-email-red.svg" height="32" alt="Email" /></a>
-  <img src="assets/link-internships-red.svg" height="32" alt="Open to internships" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/mustafa-emre-%C3%A7elebi/"><img src="assets/v3/linkedin.svg" height="40" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:mstfclb23@gmail.com"><img src="assets/v3/email.svg" height="40" alt="Email" /></a>
+  &nbsp;
+  <img src="assets/v3/internships.svg" height="40" alt="Open to internships" />
 </p>
 
-I'm a **Software Engineering student at Erciyes University** and **Head of Projects at EruSiber**. I build security tools in Python and websites with Next.js, with a growing focus on offensive security and web application security.
+I'm a **Software Engineering student at Erciyes University** and **Head of Projects at EruSiber**. I build security tools in Python and websites with Next.js. My current focus is offensive security and web application security.
 
-### My main project
+### <img src="assets/v3/section.svg" width="29" alt="" /> Featured project
 
-<a href="https://github.com/mstfemre/CrimsonWeb"><img src="assets/crimsonweb-overview-red.svg" width="100%" alt="CrimsonWeb: a Python network and web security scanner. Discover open ports and services, inspect web and TLS security, and export JSON and Markdown reports." /></a>
+<a href="https://github.com/mstfemre/CrimsonWeb"><img src="assets/v3/crimsonweb.svg" width="100%" alt="CrimsonWeb — A Python network and web security scanner. Discover open ports and services, inspect web security and TLS, and export JSON and Markdown reports." /></a>
 
-**CrimsonWeb finds open ports, identifies running services and checks websites for security issues.** I built its scanning engine in Python, independently of Nmap and masscan, to bring discovery, security checks and reporting into one tool.
+I built **CrimsonWeb** to take a scan from port discovery to a readable report. Its Python engine identifies services and checks websites for security issues without relying on Nmap or masscan.
 
 [Source code](https://github.com/mstfemre/CrimsonWeb) &nbsp; / &nbsp; [User guide](https://github.com/mstfemre/CrimsonWeb/blob/main/docs/USER_GUIDE.md) &nbsp; / &nbsp; [Local lab demo](demo/README.md)
 
-### What I work on
+### <img src="assets/v3/section.svg" width="29" alt="" /> What I work on
 
-- **Network reconnaissance** — port discovery, service fingerprinting and TLS analysis.
-- **Web security** — HTTP security checks, exposure analysis and finding validation.
-- **Python tooling** — native probes, controlled scanning and readable reports.
+<img src="assets/v3/focus.svg" width="100%" alt="Network reconnaissance — port discovery, service fingerprinting and TLS analysis. Web security — HTTP security checks, exposure analysis and finding validation. Python tooling — native probes, controlled scanning and readable reports." />
 
-### Toolkit
+### <img src="assets/v3/section.svg" width="29" alt="" /> Toolkit
 
-<p>
-  <img src="assets/tech-python-red.svg" height="36" alt="Python" />
-  <img src="assets/tech-linux-red.svg" height="36" alt="Linux" />
-  <img src="assets/tech-kali-red.svg" height="36" alt="Kali Linux" />
-  <img src="assets/tech-nextjs-red.svg" height="36" alt="Next.js" />
-  <img src="assets/tech-java-red.svg" height="36" alt="Java" />
-</p>
+<img src="assets/v3/toolkit.svg" width="100%" alt="Python, Linux, Kali Linux, Next.js and Java" />
 
-### Also building for the web
+### <img src="assets/v3/section.svg" width="29" alt="" /> Also building for the web
 
-I also build websites with Next.js: [AskMe Creative ↗](https://askmecreative.com) · [CRK Tourism ↗](https://crktourism.com)
+I built the websites for [AskMe Creative ↗](https://askmecreative.com) and [CRK Tourism ↗](https://crktourism.com) with Next.js.
 
-### Contributions
+### <img src="assets/v3/section.svg" width="29" alt="" /> Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mstfemre/mstfemre/main/assets/contributions/snake-dark.svg" />

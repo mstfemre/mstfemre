@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="148" viewBox="0 0 1000 148" role="img" aria-labelledby="title">
+  <title id="title">Toolkit — Python, Linux, Kali Linux, Next.js and Java</title>
+  <style>
+    .light { animation: light 10s ease-in-out infinite }
+    .linux { animation-delay:-8s }
+    .kali { animation-delay:-6s }
+    .next { animation-delay:-4s }
+    .java { animation-delay:-2s }
+    .signal { animation: stream 10s linear infinite }
+    @keyframes light { 0%,40%,100% { opacity:.18 } 20% { opacity:1 } }
+    @keyframes stream { to { stroke-dashoffset:-1000 } }
+    @media (prefers-reduced-motion: reduce) {
+      .light,.signal { animation:none }
+      .light { opacity:.55 }
+    }
+  </style>
+  <defs>
+    <linearGradient id="base" x2="0" y2="1">
+      <stop stop-color="#1f121e"/><stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#ff1640" stop-opacity=".6"/><stop offset="1" stop-color="#e51636" stop-opacity="0"/>
+    </radialGradient>
+    <g id="slot">
+      <path d="M-46-17v-9h9m-9 43v9h9M46-17v-9h-9m9 43v9h-9" fill="none" stroke="#a62542" stroke-width="1.5"/>
+      <path d="M-7 78l4-4h6l4 4-4 4h-6Z" fill="#ff304c"/>
+    </g>
+    <g id="glow">
+      <ellipse rx="85" ry="50" fill="url(#aura)"/>
+      <ellipse cy="78" rx="43" ry="11" fill="url(#aura)"/>
+    </g>
+    <path id="py" fill-rule="evenodd" d="M-11-14v-4q0-6 11-6t11 6v11q0 6-6 6H-5q-8 0-8 8v5h-4q-7 0-7-12t7-12H0v-2ZM-6-20a2 2 0 1 0 .01 0Z"/>
+  </defs>
+  <rect x="1" y="1" width="998" height="146" rx="16" fill="url(#base)" stroke="#6d2033" stroke-width="2"/>
+  <path d="M200 29v71m200-71v71m200-71v71m200-71v71" stroke="#562036"/>
+  <path d="M20 126H980" stroke="#84192e" stroke-width="2"/>
+  <path d="M20 126H980" stroke="#ff516b" stroke-width="2" stroke-dasharray="28 972" stroke-dashoffset="134" class="signal"/>
+  <g transform="translate(0 48)">
+    <use xlink:href="#slot" x="100"/><use xlink:href="#glow" x="100" class="light"/>
+    <use xlink:href="#slot" x="300"/><use xlink:href="#glow" x="300" class="light linux"/>
+    <use xlink:href="#slot" x="500"/><use xlink:href="#glow" x="500" class="light kali"/>
+    <use xlink:href="#slot" x="700"/><use xlink:href="#glow" x="700" class="light next"/>
+    <use xlink:href="#slot" x="900"/><use xlink:href="#glow" x="900" class="light java"/>
+    <g transform="translate(100)">
+      <use xlink:href="#py" fill="#ff9caf"/>
+      <use xlink:href="#py" fill="#ff304c" transform="rotate(180)"/>
+    </g>
+    <g transform="translate(300)" stroke-linejoin="round">
+      <path d="M-11-10q-1-16 10-16t12 15C11 0 23 4 18 17Q0 30-18 17C-22 5-11 0-11-10Z" fill="#260e1c" stroke="#ff4967" stroke-width="2"/>
+      <path d="M-7-7C-6-3-15 7-12 13Q0 26 12 13C15 6 6-3 7-7Z" fill="#ff9fb1"/>
+      <g fill="#fff1f4">
+        <ellipse cx="-4.5" cy="-13" rx="3.5" ry="5"/><ellipse cx="4.5" cy="-13" rx="3.5" ry="5"/>
+      </g>
+      <g fill="#1f0b16">
+        <ellipse cx="-3.5" cy="-12" rx="1.4" ry="2.5"/><ellipse cx="3.5" cy="-12" rx="1.4" ry="2.5"/>
+      </g>
+      <path d="M-7-8Q0-14 7-8L0-3ZM-20 12l7-3 9 11-4 5-15-4ZM20 12l-7-3-9 11 4 5 15-4Z" fill="#ff304c" stroke="#2c0b17" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(500)">
+      <path fill="#ff617d" d="M-34-15Q-12-23 6-13L-7-23 14-13 9-20 24-10 33-7 31-2 26-4 25-1 20-6 11-6Q2-4 7 3 20 14 12 25 16 14 2 6-10-2 4-10-11-17-34-15Z"/>
+      <path fill="#ff304c" d="M-33-8Q-17-13 0-9L-6-5Q-14-9-33-8ZM-26-1Q-15-5-7-3L-6 0Q-15-3-26-1ZM-16 4Q-5 1 2 10 9 19 2 26 6 9-16 4Z"/>
+      <path fill="#fff0f4" d="M19-10l6 2-3 1Z"/>
+    </g>
+    <g transform="translate(700)">
+      <circle r="24" fill="#340d20" stroke="#ff4261" stroke-width="2.5"/>
+      <path d="M-10 13V-12L13 19M9-12V5" fill="none" stroke="#ff98ab" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M2 4l11 15" stroke="#ff304c" stroke-width="4"/>
+    </g>
+    <g transform="translate(900)" fill="none" stroke-linecap="round">
+      <path d="M3-27C8-19-20-15-3-4M14-20Q-4-13 4-8Q9-4 4 0" stroke="#ff455f" stroke-width="3"/>
+      <path d="M-10-3C-35 2-8 7 13 1M-10 7Q-19 13 10 10M-7 15Q-17 20 8 18M-16 16Q-33 23-1 24Q19 24 22 19M17 0C26-3 26 7 16 9" stroke="#ff9fb0" stroke-width="2.6"/>
+    </g>
+  </g>
+  <g text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, Liberation Sans, sans-serif" font-size="22" font-weight="600" fill="#fff4f7">
+    <text x="100" y="106">Python</text><text x="300" y="106">Linux</text><text x="500" y="106">Kali Linux</text><text x="700" y="106">Next.js</text><text x="900" y="106">Java</text>
+  </g>
+</svg>

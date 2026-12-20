@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="352" viewBox="0 0 1000 352" role="img" aria-labelledby="title desc">
+  <title id="title">Mustafa Emre Çelebi — Offensive security &amp; web technologies</title>
+  <desc id="desc">Security through building. Software Engineering at Erciyes University, Kayseri, Türkiye. Open to internships. A faceted crimson wolf sits at the center of a radar display.</desc>
+  <style>
+    svg { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, "Liberation Sans", sans-serif }
+    .mono { font-family: 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace }
+    .outer { animation: orbit 56s linear infinite }
+    .inner { animation: orbit 32s linear infinite reverse }
+    .sweep { animation: orbit 10s linear infinite }
+    .signal { animation: pulse 3.6s ease-in-out infinite }
+    .scan { animation: scan 8s ease-in-out infinite }
+    .type { animation: type 12s steps(26,end) infinite }
+    .cursor { animation: blink 1.2s ease-in-out infinite }
+    @keyframes orbit { to { transform: rotate(360deg) } }
+    @keyframes pulse { 0%,100% { opacity:.36 } 50% { opacity:1 } }
+    @keyframes scan {
+      0%,9% { transform:translateY(-85px); opacity:0 }
+      19%,41% { opacity:.65 }
+      51%,100% { transform:translateY(85px); opacity:0 }
+    }
+    @keyframes type {
+      0%,4% { transform:translateX(-312px) }
+      26%,98% { transform:translateX(0) }
+      100% { transform:translateX(-312px) }
+    }
+    @keyframes blink { 0%,100% { opacity:.15 } 50% { opacity:1 } }
+    @media (prefers-reduced-motion: reduce) {
+      .outer,.inner,.sweep,.signal,.scan,.type,.cursor { animation:none }
+      .scan { opacity:0 }
+    }
+  </style>
+  <defs>
+    <radialGradient id="field" cx=".79" cy=".5" r=".56" gradientTransform="translate(0 -.55) scale(1 2.1)">
+      <stop stop-color="#621021"/><stop offset=".34" stop-color="#330f1b"/><stop offset=".7" stop-color="#161018"/><stop offset="1" stop-color="#0d1117"/>
+    </radialGradient>
+    <linearGradient id="rim" x2="1" y2=".5">
+      <stop stop-color="#a3263c"/><stop offset=".28" stop-color="#32212c"/><stop offset=".7" stop-color="#541824"/><stop offset="1" stop-color="#cc1c37"/>
+    </linearGradient>
+    <linearGradient id="laser">
+      <stop stop-color="#ff304c" stop-opacity="0"/><stop offset=".5" stop-color="#ffb4c0"/><stop offset="1" stop-color="#ff304c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="0" y2="0">
+      <stop stop-color="#ff173e" stop-opacity="0"/><stop offset=".7" stop-color="#ff173e" stop-opacity=".06"/><stop offset="1" stop-color="#ff3654" stop-opacity=".45"/>
+    </linearGradient>
+    <radialGradient id="flare">
+      <stop stop-color="#ff8294"/><stop offset=".16" stop-color="#ff304c" stop-opacity=".85"/><stop offset="1" stop-color="#ff002d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x2=".22" y2="1">
+      <stop stop-color="#ff9aab"/><stop offset=".36" stop-color="#ff304c"/><stop offset="1" stop-color="#ab0626"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ef5769" stroke-opacity=".12"/>
+      <path d="M0 0h1.5" stroke="#fc7687" stroke-opacity=".4" stroke-width="2"/>
+    </pattern>
+    <pattern id="stripes" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M-1 7l4 -7m3 7l4 -7" fill="none" stroke="#f13d57" stroke-width="2"/>
+    </pattern>
+    <clipPath id="card"><rect width="1000" height="352" rx="20"/></clipPath>
+    <clipPath id="typed"><rect class="type" width="312" height="30" y="-22"/></clipPath>
+    <!-- One mirrored half of the wolf. -->
+    <g id="wolf">
+      <path fill="#130b15" stroke="#ff3859" stroke-width="1.3" d="M0-50L24-43 76-80 65-16 78 6 57 5 65 22 34 36 0 80Z"/>
+      <path fill="url(#metal)" d="M24-43L76-80 65-16 55-29 67-64 34-32Z"/>
+      <path fill="#8d0c29" d="M42-34L63-58 53-24Z"/>
+      <path fill="#fb2549" d="M0-50L24-43 51-14 25-23 0 12Z"/>
+      <path fill="#a70a2b" d="M0-50L25-23 0 12Z"/>
+      <path fill="#500e24" d="M0-49L14-29 0-9Z"/>
+      <path fill="#ff7589" d="M0-50L24-43 34-32 21-39Z"/>
+      <path fill="url(#metal)" d="M51-24L78 6 52-1 34 19 19 21 52-10 37-16Z"/>
+      <path fill="#c00a2d" d="M52-1L65 22 34 36 45 19 54 16 48 7Z"/>
+      <path fill="#ff5772" d="M65 22L34 36 46 24Z"/>
+      <path fill="url(#metal)" d="M0 80L20 44 43 23 32 45Z"/>
+      <path fill="#8c0c26" d="M0 80L12 57 32 45Z"/>
+      <path fill="#ee143a" d="M0 20L26-15 12 13 17 37 0 54Z"/>
+      <path fill="#760820" d="M0 20L12 13 0 54Z"/>
+      <path fill="#120b14" d="M0 39L13 37 0 52Z"/>
+      <path fill="#ff99aa" d="M0 38L13 37 0 41Z"/>
+      <path fill="#ff304c" d="M15 11L47-6 32 12 20 15Z"/>
+      <path fill="#fff4ee" d="M17 10L43-3 31 9 22 12Z"/>
+      <path fill="#ffc5cc" d="M76-80L65-16 66-35Z"/>
+      <path fill="#ff979f" d="M0 80L20 44 15 57Z"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1000" height="352" fill="url(#field)"/>
+    <path fill="url(#grid)" d="M0 0H1000V352H0Z" opacity=".58"/>
+    <g fill="none" stroke="#84162b" stroke-width="1">
+      <path d="M410 0l30 30h138l41 41h62M497 0l20 20h69l41 41h24M1000 49h-44l-31 31h-37M1000 59h-39l-30 30"/>
+      <path d="M438 242h111l29-29h67M477 254h78l30-29h42M500 352l40-40h70l27-27h50M1000 273h-42l-41-41h-33M1000 282h-46l-28-28"/>
+      <path d="M629 0v30l-29 29v61l40 40M955 352v-46l-61-61" opacity=".5"/>
+    </g>
+    <g fill="#ff304c">
+      <circle cx="477" cy="254" r="2"/><circle cx="931" cy="89" r="2.5"/><circle cx="627" cy="225" r="2"/>
+      <circle cx="651" cy="61" r="2"/><circle cx="926" cy="254" r="2.5"/>
+      <path d="M578 30l20 20h-8l-20-20ZM959 273h28v-3h-31Z"/>
+    </g>
+    <g transform="translate(792 176)">
+      <g fill="none">
+        <circle r="196" stroke="#ff304c" stroke-opacity=".18" stroke-dasharray="1 7"/>
+        <circle r="166" stroke="#751329"/>
+        <circle r="158" stroke="#c42543" stroke-width="6" stroke-dasharray="1 4.17"/>
+        <circle r="155" stroke="#ff6479" stroke-width="12" stroke-dasharray="1.5 59.37"/>
+        <circle r="145" stroke="#6d1327"/>
+        <circle r="129" stroke="#ec2948" stroke-opacity=".6"/>
+        <circle r="107" stroke="#fa3852" stroke-dasharray="2 5" opacity=".65"/>
+        <path stroke="#ee2f4e" opacity=".38" d="M-210 0h420M0-176v352M-112-112l224 224M112-112l-224 224"/>
+        <g class="outer">
+          <circle r="147" stroke="#ff304c" stroke-width="4" stroke-dasharray="90 14 17 105 5 44 132 55"/>
+          <circle r="139" stroke="#fd4962" stroke-width="8" stroke-dasharray="2 5.04" opacity=".5"/>
+          <circle r="170" stroke="#e1193d" stroke-width="2" stroke-dasharray="58 209"/>
+          <circle cx="147" r="14" fill="url(#flare)"/><circle cx="147" r="3" fill="#fff1ef"/>
+        </g>
+        <g class="inner">
+          <circle r="118" stroke="#eb1839" stroke-width="5" stroke-dasharray="35 12 4 65 19 50.35"/>
+          <circle r="124" stroke="#ff7183" stroke-width="1.5" stroke-dasharray="46 149"/>
+        </g>
+      </g>
+      <g class="sweep">
+        <path d="M0 0L128 0A128 128 0 0 1 64 111Z" fill="url(#beam)"/>
+        <path d="M0 0H128" stroke="#ff637c" stroke-width="1.5"/>
+        <circle cx="127" r="13" fill="url(#flare)"/><circle cx="127" r="2.5" fill="white"/>
+      </g>
+      <g fill="#ff5f78">
+        <path d="M-176-5l8 5-8 5ZM176-5l-8 5 8 5ZM-5-136l5 8 5-8ZM-5 136l5-8 5 8Z"/>
+        <path d="M-97-68v-18h18M97-68v-18H79M-97 68v18h18M97 68v18H79" stroke="#ff6e89" stroke-width="2" fill="none"/>
+      </g>
+      <circle r="96" fill="#1a0d17" stroke="#690c23"/>
+      <circle r="108" fill="url(#flare)" opacity=".45" class="signal"/>
+      <use xlink:href="#wolf"/><use xlink:href="#wolf" transform="scale(-1 1)"/>
+      <ellipse cy="5" rx="84" ry="11" fill="url(#flare)" class="signal" opacity=".5"/>
+      <path d="M-104 0H104" class="scan" stroke="url(#laser)" stroke-width="2"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="998" height="350" rx="19" fill="none" stroke="url(#rim)" stroke-width="2"/>
+  <path d="M17 43V25q0-8 8-8h18M957 17h18q8 0 8 8v18M17 309v18q0 8 8 8h18M957 335h18q8 0 8-8v-18" fill="none" stroke="#ff304c" stroke-width="2"/>
+  <g transform="translate(48 48)">
+    <path fill="#ff304c" d="M0 18L9 0h7L7 18ZM12 18l9-18h7l-9 18ZM24 18l9-18h7l-9 18Z"/>
+    <text class="mono" x="52" y="15" fill="#ffe8ed" font-weight="700" font-size="17" letter-spacing="2.6">MSTFEMRE</text>
+    <path d="M179 9H260l8 8h33" stroke="#9c1a32" fill="none"/>
+    <path d="M252 9h8l8 8h9" stroke="#ef233c" stroke-width="2" fill="none"/>
+    <circle cx="328" cy="9" r="12" fill="url(#flare)" class="signal"/>
+    <circle cx="328" cy="9" r="4" fill="#ff4b62"/>
+    <text x="344" y="14" class="mono" font-size="15" letter-spacing="1" fill="#ff8294">OPEN TO INTERNSHIPS</text>
+  </g>
+  <text x="44" y="145" textLength="521" lengthAdjust="spacingAndGlyphs" font-size="55" font-weight="700" letter-spacing="-1.9" fill="#fff9fb">Mustafa Emre Çelebi</text>
+  <text x="48" y="188" font-size="25" font-weight="500" fill="#d1d2de">Offensive security &amp; web technologies</text>
+  <g transform="translate(49 240)">
+    <path d="M1-15L10-7 1 1M15 1h10" stroke="#ff304c" stroke-width="3" fill="none"/>
+    <g transform="translate(36)">
+      <g clip-path="url(#typed)">
+        <text class="mono" textLength="312" lengthAdjust="spacingAndGlyphs" font-size="20" fill="#ff7288">Security through building.</text>
+      </g>
+      <g class="type"><rect x="316" y="-17" width="10" height="21" class="cursor" fill="#ff304c"/></g>
+    </g>
+  </g>
+  <path d="M48 272H565l11-11h21" stroke="#572032" fill="none"/>
+  <path fill="url(#stripes)" d="M498 266h64v6h-64Z"/>
+  <g transform="translate(48 305)">
+    <g fill="none" stroke="#ff5168" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M10 2Q2-6 2-10a8 8 0 1 1 16 0Q18-6 10 2Z"/><circle cx="10" cy="-10" r="2.6"/>
+      <path d="M183-10l13-6 13 6-13 6ZM188-8v7q8 5 16 0v-7M209-10v9"/>
+    </g>
+    <g class="mono" font-size="15" letter-spacing=".65" fill="#c2bbc9">
+      <text x="31">KAYSERI, TR</text>
+      <text x="221">ERCIYES UNIV · SOFTWARE ENG</text>
+    </g>
+    <path d="M155-16V2" stroke="#743249"/>
+  </g>
+</svg>

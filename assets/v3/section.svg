@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="22" viewBox="0 0 40 22" role="img">
+  <title>Crimson section marker</title>
+  <style>
+    path { animation: light 5s ease-in-out infinite }
+    .b { animation-delay:.28s }
+    .c { animation-delay:.56s }
+    @keyframes light { 0%,30%,100% { opacity:.76 } 14% { opacity:1 } }
+    @media (prefers-reduced-motion: reduce) { path { animation:none } }
+  </style>
+  <g transform="translate(0 3)">
+    <path fill="#ff304c" d="M0 18L9 0h7L7 18Z"/>
+    <path fill="#ef233c" d="M12 18l9-18h7l-9 18Z" class="b"/>
+    <path fill="#b01833" d="M24 18l9-18h7l-9 18Z" class="c"/>
+  </g>
+</svg>
