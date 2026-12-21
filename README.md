@@ -53,24 +53,7 @@ Sites I designed and launched for real businesses: [ASKME Creative](https://askm
 
 ## Skills
 
-**Security** &nbsp; Penetration testing · Reconnaissance and port scanning · Service fingerprinting · TLS analysis · Web application security<br />
-**Security tools** &nbsp; Kali Linux · Nmap · Metasploit · Wireshark · sqlmap · Hydra · John the Ripper · ffuf<br />
-**Networking** &nbsp; TCP/IP · IPv4 subnetting (VLSM) · VLAN · Static routing · Cisco Packet Tracer<br />
-**Languages** &nbsp; Python · Java · JavaScript · TypeScript · C++<br />
-**Web** &nbsp; Next.js · React · Node.js · Tailwind CSS<br />
-**Desktop and systems** &nbsp; Qt Quick (QML) · Java Swing · Linux · Bash · Git
-
-<br />
-
-<a href="https://mustafaemrecelebi.com"><picture>
-  <source srcset="assets/v8/contact.webp" type="image/webp" />
-  <img src="assets/v8/contact.png" width="100%" alt="Let's work together. Write to me about an internship, a project or a website." />
-</picture></a>
-
-<p align="center">
-  <a href="mailto:mstfclb23@gmail.com"><b>Email</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/mustafa-emre-%C3%A7elebi/">LinkedIn</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://mustafaemrecelebi.com">mustafaemrecelebi.com</a>
-</p>
+<picture>
+  <source srcset="assets/v8/skills.webp" type="image/webp" />
+  <img src="assets/v8/skills.png" width="100%" alt="Skills. Security: penetration testing, reconnaissance and port scanning, service fingerprinting, TLS analysis, web application security. Security tools: Kali Linux, Nmap, Metasploit, Wireshark, sqlmap, Hydra, John the Ripper, ffuf. Networking: TCP/IP, IPv4 subnetting (VLSM), VLAN, static routing, Cisco Packet Tracer. Languages: Python, Java, JavaScript, TypeScript, C++. Web: Next.js, React, Node.js, Tailwind CSS. Desktop and systems: Qt Quick (QML), Java Swing, Linux, Bash, Git." />
+</picture>
