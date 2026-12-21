@@ -1,5 +1,5 @@
 <a href="https://mustafaemrecelebi.com"><picture>
-  <source srcset="assets/v6/hero.webp" type="image/webp" />
+  <source srcset="/mstfemre/mstfemre/raw/main/assets/v6/hero.webp" type="image/webp" />
   <img src="assets/v6/hero.png" width="100%" alt="Mustafa Emre Çelebi — Open to internships and freelance. I build the tools I use, and websites for businesses." />
 </picture></a>
 
@@ -28,7 +28,7 @@ I study **Software Engineering at Erciyes University** and I'm Head of Projects 
 <br />
 
 <picture>
-  <source srcset="assets/v8/work.webp" type="image/webp" />
+  <source srcset="/mstfemre/mstfemre/raw/main/assets/v8/work.webp" type="image/webp" />
   <img src="assets/v8/work.png" width="100%" alt="Real67 Studio, RiasPods and RiasDelta: screenshots of the three apps." />
 </picture>
 
@@ -43,7 +43,7 @@ I study **Software Engineering at Erciyes University** and I'm Head of Projects 
 ## Client work
 
 <a href="https://askmecreative.com"><picture>
-  <source srcset="assets/v8/clients.webp" type="image/webp" />
+  <source srcset="/mstfemre/mstfemre/raw/main/assets/v8/clients.webp" type="image/webp" />
   <img src="assets/v8/clients.png" width="100%" alt="ASKME Creative website, designed and built by me." />
 </picture></a>
 
@@ -54,6 +54,6 @@ Sites I designed and launched for real businesses: [ASKME Creative](https://askm
 ## Skills
 
 <picture>
-  <source srcset="assets/v8/skills.webp" type="image/webp" />
+  <source srcset="/mstfemre/mstfemre/raw/main/assets/v8/skills.webp" type="image/webp" />
   <img src="assets/v8/skills.png" width="100%" alt="Skills. Security: penetration testing, reconnaissance and port scanning, service fingerprinting, TLS analysis, web application security. Security tools: Kali Linux, Nmap, Metasploit, Wireshark, sqlmap, Hydra, John the Ripper, ffuf. Networking: TCP/IP, IPv4 subnetting (VLSM), VLAN, static routing, Cisco Packet Tracer. Languages: Python, Java, JavaScript, TypeScript, C++. Web: Next.js, React, Node.js, Tailwind CSS. Desktop and systems: Qt Quick (QML), Java Swing, Linux, Bash, Git." />
 </picture>
