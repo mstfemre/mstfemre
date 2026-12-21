@@ -1,7 +1,7 @@
-<a href="https://mustafaemrecelebi.com"><picture>
+<picture>
   <source srcset="https://raw.githubusercontent.com/mstfemre/mstfemre/main/assets/v6/hero.webp" type="image/webp" />
   <img src="assets/v6/hero.png" width="100%" alt="Mustafa Emre Çelebi — Open to internships and freelance. I build the tools I use, and websites for businesses." />
-</picture></a>
+</picture>
 
 <p align="center">
   <a href="https://mustafaemrecelebi.com"><b>mustafaemrecelebi.com</b></a>
@@ -42,10 +42,10 @@ I study **Software Engineering at Erciyes University** and I'm Head of Projects 
 
 ## Client work
 
-<a href="https://askmecreative.com"><picture>
+<picture>
   <source srcset="https://raw.githubusercontent.com/mstfemre/mstfemre/main/assets/v8/clients.webp" type="image/webp" />
   <img src="assets/v8/clients.png" width="100%" alt="ASKME Creative website, designed and built by me." />
-</picture></a>
+</picture>
 
 Sites I designed and launched for real businesses: [ASKME Creative](https://askmecreative.com) &nbsp;·&nbsp; [CRK Tourism](https://crktourism.com)
 
